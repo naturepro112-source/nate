@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "paynuke",
+  "version": "1.0.0",
+  "name": "Pay Nuke",
+  "description": "A nuke goes off on your screen when someone pays you.",
+  "environment": "client",
+  "entrypoints": { "client": ["paynuke.PayNuke"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
